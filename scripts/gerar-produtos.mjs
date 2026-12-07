@@ -107,7 +107,7 @@ function paginaHtml(itens) {
 <title>Produtos — ${LOJA}, Pitangueiras-SP</title>
 <meta name="description" content="Perfumes, maquiagem, skincare, cabelos e corpo e banho à venda na ${LOJA}, em Pitangueiras-SP. Preços, estoque e pedido pelo WhatsApp, com entrega em Pitangueiras e Sertãozinho.">
 <link rel="canonical" href="${SITE}/produtos.html">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="assets/style.css">
 <!-- Página gerada automaticamente a partir do Olist ERP (Tiny). Não edite à mão: altere o produto no Tiny. -->
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
@@ -115,8 +115,8 @@ ${JSON.stringify(ld, null, 1)}
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="/">Mais <span>Maquiagem</span></a>
-  <nav><a href="/produtos.html">Produtos</a><a href="/blog/">Blog</a><a href="/#loja">A loja</a><a href="/#duvidas">Dúvidas</a></nav>
+  <a class="logo" href="./">Mais <span>Maquiagem</span></a>
+  <nav><a href="produtos.html">Produtos</a><a href="blog/">Blog</a><a href="./#loja">A loja</a><a href="./#duvidas">Dúvidas</a></nav>
 </div></header>
 <main><section><div class="wrap">
   <h1>Produtos</h1>
