@@ -1,0 +1,4 @@
+[
+ {"id":"1001","codigo":"PERF-001","nome":"EXEMPLO Perfume Floral Eau de Parfum 100 ml","marca":"Marca Exemplo","categoria":"Perfumes >> Femininos","preco":"199.90","preco_promocional":"179.90","gtin":"7890000000001","descricao_complementar":"<p>Floral frutado, ideal para o dia a dia.</p>","anexos":[{"anexo":"https://via.placeholder.com/600.jpg"}],"saldo":"4"},
+ {"id":"1002","codigo":"OLEO-002","nome":"EXEMPLO Óleo Corporal Hidratante 200 ml","marca":"Marca Exemplo","categoria":"Corpo e banho","preco":"49.90","preco_promocional":"0","gtin":"","anexos":[],"saldo":"0"}
+]

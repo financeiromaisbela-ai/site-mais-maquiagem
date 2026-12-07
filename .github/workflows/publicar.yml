@@ -1,0 +1,45 @@
+# Publica o site no GitHub Pages e atualiza os produtos a partir do Olist ERP (Tiny).
+# Roda todo dia às 6h17 (horário de Brasília), a cada alteração no site,
+# e quando você clicar em "Run workflow" na aba Actions.
+name: Publicar site
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Buscar produtos no Tiny
+        env:
+          TINY_TOKEN: ${{ secrets.TINY_TOKEN }}
+        run: |
+          if [ -z "$TINY_TOKEN" ]; then
+            echo "::warning::Segredo TINY_TOKEN não configurado; publicando sem atualizar produtos."
+          else
+            node scripts/gerar-produtos.mjs
+          fi
+      - name: Montar a pasta do site
+        run: |
+          mkdir _site
+          cp -r index.html produtos.html produtos.xml robots.txt sitemap.xml llms.txt assets blog _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4

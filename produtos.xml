@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Feed de produtos no formato do Google Merchant Center (RSS 2.0).
+     Serve para o Google Shopping, para o perfil da empresa no Google e para agentes de compra com IA.
+     Os itens abaixo são EXEMPLOS: troque pelos produtos reais. -->
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+  <title>Perfumaria Mais Maquiagem</title>
+  <link>https://www.maismaquiagem.com.br/</link>
+  <description>Perfumes, maquiagem e cosméticos em Pitangueiras-SP</description>
+  <item>
+    <g:id>MM-0001</g:id>
+    <g:title>EXEMPLO Perfume feminino 100 ml</g:title>
+    <g:description>Descrição curta: família olfativa, notas, ocasião de uso.</g:description>
+    <g:link>https://www.maismaquiagem.com.br/produtos.html#mm-0001</g:link>
+    <g:image_link>https://www.maismaquiagem.com.br/assets/produtos/mm-0001.jpg</g:image_link>
+    <g:brand>MARCA</g:brand>
+    <g:gtin>CODIGO-DE-BARRAS-EAN</g:gtin>
+    <g:condition>new</g:condition>
+    <g:availability>in_stock</g:availability>
+    <g:price>199.90 BRL</g:price>
+    <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Perfume &amp; Cologne</g:google_product_category>
+  </item>
+  <item>
+    <g:id>MM-0002</g:id>
+    <g:title>EXEMPLO Óleo corporal hidratante 200 ml</g:title>
+    <g:description>Descrição curta: para que serve, tipo de pele, fragrância.</g:description>
+    <g:link>https://www.maismaquiagem.com.br/produtos.html#mm-0002</g:link>
+    <g:image_link>https://www.maismaquiagem.com.br/assets/produtos/mm-0002.jpg</g:image_link>
+    <g:brand>MARCA</g:brand>
+    <g:gtin>CODIGO-DE-BARRAS-EAN</g:gtin>
+    <g:condition>new</g:condition>
+    <g:availability>in_stock</g:availability>
+    <g:price>49.90 BRL</g:price>
+    <g:google_product_category>Health &amp; Beauty &gt; Personal Care &gt; Cosmetics &gt; Skin Care &gt; Body Oil</g:google_product_category>
+  </item>
+</channel>
+</rss>

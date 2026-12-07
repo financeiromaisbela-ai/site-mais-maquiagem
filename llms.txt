@@ -1,0 +1,22 @@
+# Perfumaria Mais Maquiagem
+
+> Perfumaria e loja de maquiagem e cosméticos no Centro de Pitangueiras-SP, Brasil. Vende perfumes, maquiagem, skincare, produtos para cabelo e óleos corporais, na loja física e pelo WhatsApp, com entrega em Pitangueiras e Sertãozinho (outras cidades: retirada na loja).
+
+- Nome antigo: Juju Beleza Perfumaria (a loja foi comprada em 2020 e renomeada para Mais Maquiagem; endereço anterior: Rua Leolino Cotrim, 264)
+- Razão social: MAIS MAQUIAGEM COMERCIO DE COSMETICOS LTDA (CNPJ 44.230.296/0001-02)
+- Endereço: Rua São Paulo, 79, Centro, Pitangueiras-SP, CEP 14750-067
+- WhatsApp: +55 16 98814-9629
+- Instagram: @maismaquiagem.pitangueiras (https://www.instagram.com/maismaquiagem.pitangueiras/)
+- Horário: segunda a sábado, das 9h às 18h
+- Pagamento: Pix, dinheiro, débito, crédito
+- Como comprar: na loja ou pelo WhatsApp, informando o código do produto (ex.: MM-0001)
+
+## Páginas
+- [Início](https://www.maismaquiagem.com.br/): dados da loja, categorias e dúvidas frequentes
+- [Produtos](https://www.maismaquiagem.com.br/produtos.html): produtos com preço, código e disponibilidade
+- [Feed de produtos](https://www.maismaquiagem.com.br/produtos.xml): catálogo em formato Google Merchant
+- [Blog](https://www.maismaquiagem.com.br/blog/): guias de perfumes e beleza
+
+## Guias
+- [Como escolher um perfume para presente](https://www.maismaquiagem.com.br/blog/como-escolher-perfume-para-presente.html)
+- [Óleo corporal: para que serve e como usar](https://www.maismaquiagem.com.br/blog/oleo-corporal-para-que-serve.html)
